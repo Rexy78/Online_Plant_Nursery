@@ -1,6 +1,6 @@
 # Online_Plant_Nursery
 
-# My UI/UX Project 🎨
+# UI/UX Project 🎨
 
 This project was designed using Figma.
 
